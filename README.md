@@ -37,6 +37,7 @@ Awesome curated RSS feed links related to Machine Learning, Artificial Intellige
 * Microsoft Research Blog https://www.microsoft.com/en-us/research/blog/ [(RSS)](https://www.microsoft.com/en-us/research/feed)
 * Google AI Blog https://ai.googleblog.com/ [(RSS)](http://feeds.feedburner.com/blogspot/gJZg)
 * Blog Fast AI http://nlp.fast.ai/ [(RSS)](https://www.fast.ai/atom.xml)
+* Tivrin AI & ML Verified Jobs Feed https://tivrin.com/jobs [(RSS)](https://tivrin.com/feeds/rss/ai-ml)
 
 # Reinforcement Learning
 * RL Reddit https://www.reddit.com/r/reinforcementlearning/ [(RSS)](https://www.reddit.com/r/reinforcementlearning/.rss?format=xml)
